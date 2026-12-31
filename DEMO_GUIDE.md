@@ -1,4 +1,4 @@
-# Irfan Service — Frappe Cloud Setup & GM Demo Guide
+﻿# Irfan Service — Frappe Cloud Setup & GM Demo Guide
 
 ## Part 1 — One-time setup (≈ 30 min)
 
@@ -16,7 +16,7 @@ git push -u origin main
 
 ### 2. Frappe Cloud
 1. Sign up at https://frappecloud.com (free trial).
-2. **Benches → New Bench** → Frappe **Version 15** → name it e.g. `irfan-demo`.
+2. **Benches → New Bench** → Frappe **Version 15 or 16** (both work) → name it e.g. `irfan-demo`.
 3. In the bench: **Apps → Add App → From GitHub** → connect your GitHub account → select `irfan_service`, branch `main`.
 4. **Deploy** the bench (takes ~10 min).
 5. **Sites → New Site** on that bench → subdomain e.g. `irfan-demo.frappe.cloud` → tick `irfan_service` in the apps list → Create.
@@ -29,7 +29,7 @@ git push -u origin main
 - Optional: **Website Settings → Home Page** = `irfan-request` so portal users land on the service directly.
 
 ### 4. Website signup (optional but impressive)
-Settings → **Website Settings** → tick **Allow Signup** (it's on by default). Any new signup automatically gets the `Irfan Applicant` role (see `website_user_roles` in `hooks.py`), so the GM can register from his own phone.
+Settings → **Website Settings** → tick **Allow Signup** (it's on by default). Any new signup automatically gets the `Irfan Applicant` role (set as Portal Settings → Default Role on install), so the GM can register from his own phone.
 
 ---
 

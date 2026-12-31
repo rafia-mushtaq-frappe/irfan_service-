@@ -26,10 +26,6 @@ fixtures = [
     {"dt": "Portal Menu Item", "filters": [["route", "=", "/irfan-request"]]},
 ]
 
-# Anyone who signs up on the website gets this role, so a former employee
-# can submit an Irfan request immediately.
-website_user_roles = ["Irfan Applicant"]
-
 role_home_page = {
     "Irfan Applicant": "irfan-request",
     "HR Officer": "app/irfan-request",
