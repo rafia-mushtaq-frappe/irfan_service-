@@ -1,0 +1,122 @@
+[
+ {
+  "doctype": "Notification",
+  "name": "Irfan - Submitted (to HR)",
+  "subject": "New Irfan request {{ doc.name }} from {{ doc.full_name }}",
+  "document_type": "Irfan Request",
+  "event": "Value Change",
+  "value_changed": "workflow_state",
+  "channel": "Email",
+  "enabled": 1,
+  "condition": "doc.workflow_state == \"Submitted\"",
+  "message": "<p>A new <b>{{ doc.request_type }}</b> request has been submitted by {{ doc.full_name }} (Employee ID {{ doc.employee_id }}).</p><p>Please review it in the HR desk.</p>",
+  "send_system_notification": 1,
+  "recipients": [
+   {
+    "receiver_by_role": "HR Officer"
+   }
+  ],
+  "modified": "2026-12-30 12:00:00.000000",
+  "is_standard": 0
+ },
+ {
+  "doctype": "Notification",
+  "name": "Irfan - Submitted (to Applicant)",
+  "subject": "Your Irfan request {{ doc.name }} was received",
+  "document_type": "Irfan Request",
+  "event": "Value Change",
+  "value_changed": "workflow_state",
+  "channel": "Email",
+  "enabled": 1,
+  "condition": "doc.workflow_state == \"Submitted\"",
+  "message": "<p>Dear {{ doc.full_name }},</p><p>Your request for a <b>{{ doc.request_type }}</b> was received on {{ doc.submitted_on }} and is now with the Human Resources department.</p>",
+  "send_system_notification": 1,
+  "recipients": [
+   {
+    "receiver_by_document_field": "applicant"
+   }
+  ],
+  "modified": "2026-12-30 12:00:00.000000",
+  "is_standard": 0
+ },
+ {
+  "doctype": "Notification",
+  "name": "Irfan - Approved",
+  "subject": "Your Irfan request {{ doc.name }} was approved",
+  "document_type": "Irfan Request",
+  "event": "Value Change",
+  "value_changed": "workflow_state",
+  "channel": "Email",
+  "enabled": 1,
+  "condition": "doc.workflow_state == \"Approved\"",
+  "message": "<p>Dear {{ doc.full_name }},</p><p>Your request has been <b>approved</b>. HR is preparing your document; you will be notified when it is ready to download.</p>",
+  "send_system_notification": 1,
+  "recipients": [
+   {
+    "receiver_by_document_field": "applicant"
+   }
+  ],
+  "modified": "2026-12-30 12:00:00.000000",
+  "is_standard": 0
+ },
+ {
+  "doctype": "Notification",
+  "name": "Irfan - Rejected",
+  "subject": "Your Irfan request {{ doc.name }} was rejected",
+  "document_type": "Irfan Request",
+  "event": "Value Change",
+  "value_changed": "workflow_state",
+  "channel": "Email",
+  "enabled": 1,
+  "condition": "doc.workflow_state == \"Rejected\"",
+  "message": "<p>Dear {{ doc.full_name }},</p><p>Your request has been <b>rejected</b>.</p><p><b>HR remarks:</b> {{ doc.hr_remarks }}</p>",
+  "send_system_notification": 1,
+  "recipients": [
+   {
+    "receiver_by_document_field": "applicant"
+   }
+  ],
+  "modified": "2026-12-30 12:00:00.000000",
+  "is_standard": 0
+ },
+ {
+  "doctype": "Notification",
+  "name": "Irfan - Returned",
+  "subject": "Action required on Irfan request {{ doc.name }}",
+  "document_type": "Irfan Request",
+  "event": "Value Change",
+  "value_changed": "workflow_state",
+  "channel": "Email",
+  "enabled": 1,
+  "condition": "doc.workflow_state == \"Returned to Applicant\"",
+  "message": "<p>Dear {{ doc.full_name }},</p><p>HR has returned your request for modification.</p><p><b>HR remarks:</b> {{ doc.hr_remarks }}</p><p>Please update and resubmit it from the portal.</p>",
+  "send_system_notification": 1,
+  "recipients": [
+   {
+    "receiver_by_document_field": "applicant"
+   }
+  ],
+  "modified": "2026-12-30 12:00:00.000000",
+  "is_standard": 0
+ },
+ {
+  "doctype": "Notification",
+  "name": "Irfan - Completed",
+  "subject": "Your {{ doc.request_type }} is ready to download",
+  "document_type": "Irfan Request",
+  "event": "Value Change",
+  "value_changed": "workflow_state",
+  "channel": "Email",
+  "enabled": 1,
+  "condition": "doc.workflow_state == \"Completed\"",
+  "message": "<p>Dear {{ doc.full_name }},</p><p>Your <b>{{ doc.request_type }}</b> is ready. Log in to the portal to download it.</p>",
+  "send_system_notification": 1,
+  "recipients": [
+   {
+    "receiver_by_document_field": "applicant"
+   }
+  ],
+  "modified": "2026-12-30 12:00:00.000000",
+  "is_standard": 0
+ }
+]

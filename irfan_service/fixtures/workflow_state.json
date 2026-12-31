@@ -1,0 +1,51 @@
+[
+ {
+  "doctype": "Workflow State",
+  "name": "Draft",
+  "workflow_state_name": "Draft",
+  "style": "",
+  "modified": "2026-12-30 12:00:00.000000"
+ },
+ {
+  "doctype": "Workflow State",
+  "name": "Submitted",
+  "workflow_state_name": "Submitted",
+  "style": "Primary",
+  "modified": "2026-12-30 12:00:00.000000"
+ },
+ {
+  "doctype": "Workflow State",
+  "name": "Under HR Review",
+  "workflow_state_name": "Under HR Review",
+  "style": "Warning",
+  "modified": "2026-12-30 12:00:00.000000"
+ },
+ {
+  "doctype": "Workflow State",
+  "name": "Returned to Applicant",
+  "workflow_state_name": "Returned to Applicant",
+  "style": "Warning",
+  "modified": "2026-12-30 12:00:00.000000"
+ },
+ {
+  "doctype": "Workflow State",
+  "name": "Approved",
+  "workflow_state_name": "Approved",
+  "style": "Success",
+  "modified": "2026-12-30 12:00:00.000000"
+ },
+ {
+  "doctype": "Workflow State",
+  "name": "Rejected",
+  "workflow_state_name": "Rejected",
+  "style": "Danger",
+  "modified": "2026-12-30 12:00:00.000000"
+ },
+ {
+  "doctype": "Workflow State",
+  "name": "Completed",
+  "workflow_state_name": "Completed",
+  "style": "Success",
+  "modified": "2026-12-30 12:00:00.000000"
+ }
+]

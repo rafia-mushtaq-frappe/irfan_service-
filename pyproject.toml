@@ -1,0 +1,12 @@
+[project]
+name = "irfan_service"
+authors = [{ name = "Yaseer Digital Services Platform" }]
+description = "Irfan Service - Professional Amendment Letter / Service Certificate requests for former employees"
+requires-python = ">=3.10"
+readme = "README.md"
+dynamic = ["version"]
+dependencies = []
+
+[build-system]
+requires = ["flit_core >=3.4,<4"]
+build-backend = "flit_core.buildapi"

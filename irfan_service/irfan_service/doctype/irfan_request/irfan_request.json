@@ -1,0 +1,300 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "autoname": "naming_series:",
+ "creation": "2026-12-30 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "module": "Irfan Service",
+ "name": "Irfan Request",
+ "owner": "Administrator",
+ "modified": "2026-12-30 12:00:00.000000",
+ "modified_by": "Administrator",
+ "naming_rule": "By \"Naming Series\" field",
+ "is_submittable": 0,
+ "track_changes": 1,
+ "track_seen": 1,
+ "track_views": 1,
+ "title_field": "full_name",
+ "search_fields": "full_name, employee_id, request_type",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "links": [],
+ "states": [],
+ "field_order": [
+  "naming_series",
+  "request_type",
+  "workflow_state",
+  "column_break_main",
+  "applicant",
+  "submitted_on",
+  "section_applicant",
+  "full_name",
+  "national_id",
+  "column_break_applicant",
+  "mobile_number",
+  "email_address",
+  "section_employee",
+  "employee_id",
+  "column_break_employee",
+  "last_position",
+  "service_end_reason",
+  "section_hr",
+  "hr_remarks",
+  "generated_document",
+  "column_break_hr",
+  "reviewed_by",
+  "reviewed_on",
+  "completed_on",
+  "section_tasks",
+  "tasks"
+ ],
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Series",
+   "options": "IRF-.YYYY.-.#####",
+   "default": "IRF-.YYYY.-.#####",
+   "hidden": 1,
+   "print_hide": 1
+  },
+  {
+   "fieldname": "request_type",
+   "fieldtype": "Select",
+   "label": "Request Type",
+   "options": "\nProfessional Amendment Letter\nService Certificate",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "workflow_state",
+   "fieldtype": "Link",
+   "label": "Status",
+   "options": "Workflow State",
+   "read_only": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "no_copy": 1
+  },
+  {
+   "fieldname": "column_break_main",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "applicant",
+   "fieldtype": "Link",
+   "label": "Applicant (User)",
+   "options": "User",
+   "read_only": 1,
+   "in_standard_filter": 1,
+   "default": "__user",
+   "no_copy": 1
+  },
+  {
+   "fieldname": "submitted_on",
+   "fieldtype": "Datetime",
+   "label": "Submitted On",
+   "read_only": 1,
+   "no_copy": 1
+  },
+  {
+   "fieldname": "section_applicant",
+   "fieldtype": "Section Break",
+   "label": "Applicant Information (retrieved from account)"
+  },
+  {
+   "fieldname": "full_name",
+   "fieldtype": "Data",
+   "label": "Name",
+   "read_only": 1,
+   "in_list_view": 1,
+   "fetch_from": "applicant.full_name",
+   "fetch_if_empty": 1
+  },
+  {
+   "fieldname": "national_id",
+   "fieldtype": "Data",
+   "label": "ID Number",
+   "read_only": 1,
+   "fetch_from": "applicant.national_id",
+   "fetch_if_empty": 1
+  },
+  {
+   "fieldname": "column_break_applicant",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mobile_number",
+   "fieldtype": "Data",
+   "label": "Mobile Number",
+   "options": "Phone",
+   "read_only": 1,
+   "fetch_from": "applicant.mobile_no",
+   "fetch_if_empty": 1
+  },
+  {
+   "fieldname": "email_address",
+   "fieldtype": "Data",
+   "label": "Email Address",
+   "options": "Email",
+   "read_only": 1,
+   "fetch_from": "applicant.email",
+   "fetch_if_empty": 1
+  },
+  {
+   "fieldname": "section_employee",
+   "fieldtype": "Section Break",
+   "label": "Employment Information"
+  },
+  {
+   "fieldname": "employee_id",
+   "fieldtype": "Data",
+   "label": "Employee ID",
+   "reqd": 1,
+   "in_list_view": 1,
+   "description": "Verification against the HR system will be added later."
+  },
+  {
+   "fieldname": "column_break_employee",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "last_position",
+   "fieldtype": "Data",
+   "label": "Last Position Held"
+  },
+  {
+   "fieldname": "service_end_reason",
+   "fieldtype": "Select",
+   "label": "Service End Reason",
+   "options": "\nRetirement\nResignation"
+  },
+  {
+   "fieldname": "section_hr",
+   "fieldtype": "Section Break",
+   "label": "HR Processing",
+   "collapsible": 1
+  },
+  {
+   "fieldname": "hr_remarks",
+   "fieldtype": "Small Text",
+   "label": "HR Remarks",
+   "permlevel": 1,
+   "description": "Visible to the applicant. Mandatory when rejecting or returning."
+  },
+  {
+   "fieldname": "generated_document",
+   "fieldtype": "Attach",
+   "label": "Generated Document",
+   "permlevel": 1,
+   "description": "The letter / certificate the applicant downloads."
+  },
+  {
+   "fieldname": "column_break_hr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "reviewed_by",
+   "fieldtype": "Link",
+   "label": "Reviewed By",
+   "options": "User",
+   "read_only": 1,
+   "no_copy": 1
+  },
+  {
+   "fieldname": "reviewed_on",
+   "fieldtype": "Datetime",
+   "label": "Reviewed On",
+   "read_only": 1,
+   "no_copy": 1
+  },
+  {
+   "fieldname": "completed_on",
+   "fieldtype": "Datetime",
+   "label": "Completed On",
+   "read_only": 1,
+   "no_copy": 1
+  },
+  {
+   "fieldname": "section_tasks",
+   "fieldtype": "Section Break",
+   "label": "Tasks"
+  },
+  {
+   "fieldname": "tasks",
+   "fieldtype": "Table",
+   "label": "Tasks",
+   "options": "Irfan Task",
+   "permlevel": 1
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1
+  },
+  {
+   "role": "System Manager",
+   "permlevel": 1,
+   "read": 1,
+   "write": 1
+  },
+  {
+   "role": "HR Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1
+  },
+  {
+   "role": "HR Manager",
+   "permlevel": 1,
+   "read": 1,
+   "write": 1
+  },
+  {
+   "role": "HR Officer",
+   "read": 1,
+   "write": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "HR Officer",
+   "permlevel": 1,
+   "read": 1,
+   "write": 1
+  },
+  {
+   "role": "Irfan Applicant",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "if_owner": 1,
+   "print": 1
+  },
+  {
+   "role": "Irfan Applicant",
+   "permlevel": 1,
+   "if_owner": 1,
+   "read": 1
+  }
+ ]
+}

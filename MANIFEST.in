@@ -1,0 +1,18 @@
+﻿include MANIFEST.in
+include README.md
+include *.json
+include *.md
+include *.py
+include *.txt
+recursive-include irfan_service *.css
+recursive-include irfan_service *.csv
+recursive-include irfan_service *.html
+recursive-include irfan_service *.ico
+recursive-include irfan_service *.js
+recursive-include irfan_service *.json
+recursive-include irfan_service *.md
+recursive-include irfan_service *.png
+recursive-include irfan_service *.py
+recursive-include irfan_service *.svg
+recursive-include irfan_service *.txt
+recursive-exclude irfan_service *.pyc

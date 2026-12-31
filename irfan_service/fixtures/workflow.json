@@ -1,0 +1,115 @@
+[
+ {
+  "doctype": "Workflow",
+  "name": "Irfan Request Workflow",
+  "workflow_name": "Irfan Request Workflow",
+  "document_type": "Irfan Request",
+  "is_active": 1,
+  "override_status": 0,
+  "send_email_alert": 1,
+  "workflow_state_field": "workflow_state",
+  "modified": "2026-12-30 12:00:00.000000",
+  "states": [
+   {
+    "state": "Draft",
+    "allow_edit": "Irfan Applicant",
+    "doc_status": "0",
+    "is_optional_state": 0
+   },
+   {
+    "state": "Submitted",
+    "allow_edit": "HR Officer",
+    "doc_status": "0",
+    "is_optional_state": 0
+   },
+   {
+    "state": "Under HR Review",
+    "allow_edit": "HR Officer",
+    "doc_status": "0",
+    "is_optional_state": 0
+   },
+   {
+    "state": "Returned to Applicant",
+    "allow_edit": "Irfan Applicant",
+    "doc_status": "0",
+    "is_optional_state": 0
+   },
+   {
+    "state": "Approved",
+    "allow_edit": "HR Officer",
+    "doc_status": "0",
+    "is_optional_state": 0
+   },
+   {
+    "state": "Rejected",
+    "allow_edit": "HR Officer",
+    "doc_status": "0",
+    "is_optional_state": 0
+   },
+   {
+    "state": "Completed",
+    "allow_edit": "HR Manager",
+    "doc_status": "0",
+    "is_optional_state": 0
+   }
+  ],
+  "transitions": [
+   {
+    "state": "Draft",
+    "action": "Submit",
+    "next_state": "Submitted",
+    "allowed": "Irfan Applicant",
+    "allow_self_approval": 1,
+    "condition": ""
+   },
+   {
+    "state": "Submitted",
+    "action": "Start Review",
+    "next_state": "Under HR Review",
+    "allowed": "HR Officer",
+    "allow_self_approval": 1,
+    "condition": ""
+   },
+   {
+    "state": "Under HR Review",
+    "action": "Approve",
+    "next_state": "Approved",
+    "allowed": "HR Officer",
+    "allow_self_approval": 1,
+    "condition": ""
+   },
+   {
+    "state": "Under HR Review",
+    "action": "Reject",
+    "next_state": "Rejected",
+    "allowed": "HR Officer",
+    "allow_self_approval": 1,
+    "condition": ""
+   },
+   {
+    "state": "Under HR Review",
+    "action": "Return",
+    "next_state": "Returned to Applicant",
+    "allowed": "HR Officer",
+    "allow_self_approval": 1,
+    "condition": ""
+   },
+   {
+    "state": "Returned to Applicant",
+    "action": "Resubmit",
+    "next_state": "Submitted",
+    "allowed": "Irfan Applicant",
+    "allow_self_approval": 1,
+    "condition": ""
+   },
+   {
+    "state": "Approved",
+    "action": "Complete",
+    "next_state": "Completed",
+    "allowed": "HR Officer",
+    "allow_self_approval": 1,
+    "condition": ""
+   }
+  ]
+ }
+]

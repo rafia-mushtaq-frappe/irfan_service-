@@ -1,0 +1,44 @@
+[
+ {
+  "doctype": "Workflow Action Master",
+  "name": "Submit",
+  "workflow_action_name": "Submit",
+  "modified": "2026-12-30 12:00:00.000000"
+ },
+ {
+  "doctype": "Workflow Action Master",
+  "name": "Start Review",
+  "workflow_action_name": "Start Review",
+  "modified": "2026-12-30 12:00:00.000000"
+ },
+ {
+  "doctype": "Workflow Action Master",
+  "name": "Approve",
+  "workflow_action_name": "Approve",
+  "modified": "2026-12-30 12:00:00.000000"
+ },
+ {
+  "doctype": "Workflow Action Master",
+  "name": "Reject",
+  "workflow_action_name": "Reject",
+  "modified": "2026-12-30 12:00:00.000000"
+ },
+ {
+  "doctype": "Workflow Action Master",
+  "name": "Return",
+  "workflow_action_name": "Return",
+  "modified": "2026-12-30 12:00:00.000000"
+ },
+ {
+  "doctype": "Workflow Action Master",
+  "name": "Resubmit",
+  "workflow_action_name": "Resubmit",
+  "modified": "2026-12-30 12:00:00.000000"
+ },
+ {
+  "doctype": "Workflow Action Master",
+  "name": "Complete",
+  "workflow_action_name": "Complete",
+  "modified": "2026-12-30 12:00:00.000000"
+ }
+]
