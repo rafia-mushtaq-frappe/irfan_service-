@@ -30,6 +30,7 @@ def after_install():
     create_roles()
     create_national_id_field()
     set_portal_default_role()
+    add_portal_menu_item()
     # after_install runs *before* Frappe syncs fixtures, so sync now to make
     # the workflow and notifications available for the demo users below.
     sync_fixtures("irfan_service")
@@ -46,6 +47,21 @@ def create_roles():
 def set_portal_default_role():
     """Anyone who signs up on the website becomes an Irfan Applicant."""
     frappe.db.set_single_value("Portal Settings", "default_role", "Irfan Applicant")
+
+
+def add_portal_menu_item():
+    """Adds 'Irfan Requests' to the portal sidebar for applicants."""
+    portal = frappe.get_doc("Portal Settings")
+    if any(i.route == "/irfan-request" for i in portal.menu):
+        return
+    portal.append("menu", {
+        "title": "Irfan Requests",
+        "route": "/irfan-request",
+        "reference_doctype": "Irfan Request",
+        "role": "Irfan Applicant",
+        "enabled": 1,
+    })
+    portal.save(ignore_permissions=True)
 
 
 def create_national_id_field():

@@ -23,7 +23,6 @@ fixtures = [
     ]]]},
     {"dt": "Workflow", "filters": [["name", "=", "Irfan Request Workflow"]]},
     {"dt": "Notification", "filters": [["name", "like", "Irfan%"]]},
-    {"dt": "Portal Menu Item", "filters": [["route", "=", "/irfan-request"]]},
 ]
 
 role_home_page = {
